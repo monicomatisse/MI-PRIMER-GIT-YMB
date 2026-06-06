@@ -1,0 +1,9 @@
+primer comando se encarga de poder configurar los elementos de la computadora con el repositorio
+
+git config --global user.name "tunombredeusuario"
+git config --global user.email "tuemail"
+esos dos elementos se obtienen de la cuenta de GitHub
+nota: estos comandos solo se registran una sola vez en una computadora personal
+
+git config --global user.name 
+git config --global user.email
